@@ -1,0 +1,52 @@
+{
+  "version" : 1,
+  "fileName" : "pg_backup_last.sql.gz",
+  "totalSizeBytes" : 8229117,
+  "chunkSizeBytes" : 1048576,
+  "totalParts" : 8,
+  "sha256" : "a3f8a9a84ab171d18f14b8ce67f6d988af2811894c3b96782cddcd99eaad17a4",
+  "engine" : "pure_jdbc",
+  "schemas" : [ "ALL" ],
+  "createdAt" : "2026-12-05T02:00:18.000835551Z",
+  "parts" : [ {
+    "index" : 1,
+    "fileName" : "pg_backup_last.sql.gz.part001",
+    "sizeBytes" : 1048576,
+    "sha256" : "44c49b6f2ce011641147b680d7745e86abf550b827e3c618aacfcbdb21c11ae5"
+  }, {
+    "index" : 2,
+    "fileName" : "pg_backup_last.sql.gz.part002",
+    "sizeBytes" : 1048576,
+    "sha256" : "d9121abf3938e4941b63bcf665257274d83d8243bafd7f8da2119b8907f1fd30"
+  }, {
+    "index" : 3,
+    "fileName" : "pg_backup_last.sql.gz.part003",
+    "sizeBytes" : 1048576,
+    "sha256" : "3eef907807b7da3d8f93019bcf57521505092b1d6ab3d1fd525531dc61d16ead"
+  }, {
+    "index" : 4,
+    "fileName" : "pg_backup_last.sql.gz.part004",
+    "sizeBytes" : 1048576,
+    "sha256" : "976fc07493448b2b79967f119d2a61ff9e7001175780b269d4a3fa7944fef92a"
+  }, {
+    "index" : 5,
+    "fileName" : "pg_backup_last.sql.gz.part005",
+    "sizeBytes" : 1048576,
+    "sha256" : "c5e8e68ee5b347ca7bc6606168a7a34555f86d038fb2aa55a0750e0d50a1332e"
+  }, {
+    "index" : 6,
+    "fileName" : "pg_backup_last.sql.gz.part006",
+    "sizeBytes" : 1048576,
+    "sha256" : "3aac64db0155367bdc194461efaa567bccebf0c85a99b7d2f65f9db1b69d1844"
+  }, {
+    "index" : 7,
+    "fileName" : "pg_backup_last.sql.gz.part007",
+    "sizeBytes" : 1048576,
+    "sha256" : "79e422e250ed9ec2f0e6caaaaf6ea8091a3cfd49375b38322fd136316019161b"
+  }, {
+    "index" : 8,
+    "fileName" : "pg_backup_last.sql.gz.part008",
+    "sizeBytes" : 889085,
+    "sha256" : "57e5bb1abdc878d246ad3129b3385cf608298d1aeca653eadea2d36549119adc"
+  } ]
+}
