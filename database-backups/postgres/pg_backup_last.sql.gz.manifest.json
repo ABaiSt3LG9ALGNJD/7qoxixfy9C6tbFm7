@@ -1,0 +1,62 @@
+{
+  "version" : 1,
+  "fileName" : "pg_backup_last.sql.gz",
+  "totalSizeBytes" : 9800576,
+  "chunkSizeBytes" : 1048576,
+  "totalParts" : 10,
+  "sha256" : "bb02166688f681ef70136a20c9b03d60d4a0ca7ae431d6c13886622942e0b00d",
+  "engine" : "testcontainers_pg_dump",
+  "schemas" : [ "ALL" ],
+  "createdAt" : "2026-12-12T02:00:44.336367604Z",
+  "parts" : [ {
+    "index" : 1,
+    "fileName" : "pg_backup_last.sql.gz.part001",
+    "sizeBytes" : 1048576,
+    "sha256" : "ef490b119a7149b7aed9acbd89d9a2b6d9e255dca54290ea56e083c8e29e1610"
+  }, {
+    "index" : 2,
+    "fileName" : "pg_backup_last.sql.gz.part002",
+    "sizeBytes" : 1048576,
+    "sha256" : "65106aa9a13d06b73b9585357ead7bb556fc8aa694ebe9c613ce1456f2cde2d0"
+  }, {
+    "index" : 3,
+    "fileName" : "pg_backup_last.sql.gz.part003",
+    "sizeBytes" : 1048576,
+    "sha256" : "e5e0d23e14db3b831d6c92ff6202453ee62109211d803bc2ae1397df7c177ae3"
+  }, {
+    "index" : 4,
+    "fileName" : "pg_backup_last.sql.gz.part004",
+    "sizeBytes" : 1048576,
+    "sha256" : "5ccd546b10594d986a663378e16b143f0db47c8379f5f7171903603a638ef708"
+  }, {
+    "index" : 5,
+    "fileName" : "pg_backup_last.sql.gz.part005",
+    "sizeBytes" : 1048576,
+    "sha256" : "7d856cdef09f7d07cf015381bbb7fcfd90edb8849137193744c469d98777259c"
+  }, {
+    "index" : 6,
+    "fileName" : "pg_backup_last.sql.gz.part006",
+    "sizeBytes" : 1048576,
+    "sha256" : "9b8dee44049131af05d0bbf08a45c395e885eaa46482def598d024eedb7fbdcc"
+  }, {
+    "index" : 7,
+    "fileName" : "pg_backup_last.sql.gz.part007",
+    "sizeBytes" : 1048576,
+    "sha256" : "bdab18853f859bc6f1636835ecb303e05f5108f2eae4e5e5416431c55969a5e1"
+  }, {
+    "index" : 8,
+    "fileName" : "pg_backup_last.sql.gz.part008",
+    "sizeBytes" : 1048576,
+    "sha256" : "e2d64079fb40991e23b9a23dec73d0e25084e92f8d2019356c81b39f0d83abfc"
+  }, {
+    "index" : 9,
+    "fileName" : "pg_backup_last.sql.gz.part009",
+    "sizeBytes" : 1048576,
+    "sha256" : "c6bb37c10ace5d32562f857a51e33865a8fb571a360f80d2a0da0593c1c70ca6"
+  }, {
+    "index" : 10,
+    "fileName" : "pg_backup_last.sql.gz.part010",
+    "sizeBytes" : 363392,
+    "sha256" : "fbd98d11df8dd9facc28fb2c405d69ccac4cd0dd8d0bd2375d9fdfa7c32e44c6"
+  } ]
+}
